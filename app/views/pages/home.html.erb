@@ -1,0 +1,35 @@
+  <main class="main">
+    <div class="header">
+      <div class="image-container">
+        <img src="/avatar.png" alt="Geometric pattern avatar graphic">
+      </div>
+      <div>
+        <h1 class="h1">Karen Barbé</h1>
+        <div class="icons-container">
+          <a class='link' href="https://github.com/karenbarbe" target="_blank">
+        <i class="fa-brands fa-github"></i> GitHub
+        </a>
+          <a class='link' href="https://www.linkedin.com/in/karenbarbe/" target="_blank">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+          <a class='link' href="https://www.instagram.com/karenbarbe" target="_blank">
+        <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+        </div>
+      </div>
+    </div>
+
+    <h2>My favorite books</h2>
+
+    <ul>
+      <% @list_of_items.each do |the_item| %>
+        <li>
+          <a href="<%= the_item.link_url %>" target="_blank">
+            <%= the_item.link_description %>
+          </a>
+        </li>
+      <% end %>
+    </ul>
+
+
+  </main>
